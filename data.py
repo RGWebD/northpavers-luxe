@@ -24,7 +24,7 @@ PROCESS = [
   ("II","Custom design & quote","Once we know the service you need, we show you the designs we can offer, with the costs and rates laid out."),
   ("III","Previous work","We show you projects we've finished for the same service, so you can see the finish before you commit."),
   ("IV","Contract & planning","When you're happy with the advice and the price, we put every detail in writing, including the timeline for delivery."),
-  ("V","Laid, sanded, sealed","Pavers set, joints sanded, the finish checked with you. Delivered on the timeline agreed in the contract."),
+  ("V","Laid, sanded, finished","Pavers set, joints sanded, the finish checked with you. Delivered on the timeline agreed in the contract."),
 ]
 
 # slug, name, one-liner, long text, bullets, img, alt
@@ -40,11 +40,11 @@ SERVICES = [
  ("driveways","Driveways","Interlocking strength at the front of the house.",
   "Paver driveways are a handsome, durable alternative to plain concrete or asphalt. Individual units of concrete, brick or natural stone interlock to form a solid yet flexible surface, and any single paver can be lifted and replaced.",
   ["Increased property value","Improved drainage","Low maintenance","Flexibility","Easy repairs","Durability"],
-  "driveway","A curved grey paver driveway leading to a new white farmhouse"),
+  None,None),
  ("walkways","Walkways","Paths in the style, color and size you choose.",
   "From the front door to the garden gate, we create walkways in the style, color and size you want, from wide formal runs to curved garden paths.",
   ["Custom layout","Choice of color & pattern","Durability","Low maintenance"],
-  "oak-walkway","A long grey paver walkway crossing a green lawn under live oaks"),
+  "driveway","A curved grey paver walkway leading to the front door of a new white farmhouse"),
  ("fire-pits","Fire Pits","A gathering place, built in stone.",
   "Customers have trusted us with paver fire pits as part of their patios: a round, stone-built centerpiece set into gravel or pavers for evenings outside.",
   ["Built with the patio","Matching stone","Gravel or paver surround"],

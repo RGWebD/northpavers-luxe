@@ -196,7 +196,7 @@ def services():
         lis = "".join(f'<li>{b}</li>' for b in bul)
         rows.append(f'''<article class="sv rv-up" id="{slug}">{ph}<div class="sv-tx"><p class="sv-n">{i:02d}</p><h2 class="h3">{name}</h2><p class="sv-one">{one}</p><p>{long}</p><ul class="sv-b">{lis}</ul><a class="lk" href="./#estimate">Free estimate for {name.lower()} →</a></div></article>''')
     body = f'''<body class="inner">{header("services")}<main id="main">
-<section class="phero"><img src="assets/img/pool-white-house.webp" alt="A light grey paver pool deck behind a white modern farmhouse" width="1500" height="1300"><div class="wrap phero-in"><nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> / <span>Services</span></nav><h1 class="h1">Hardscape services</h1><p class="lead">Twelve ways we shape outdoor space across Gainesville and North Florida, all quoted free.</p></div></section>
+<section class="phero"><img src="assets/img/farmhouse-pool.webp" alt="A light paver pool deck with stone pillars behind a white farmhouse" width="1450" height="1536" style="object-position:50% 62%"><div class="wrap phero-in"><nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> / <span>Services</span></nav><h1 class="h1">Hardscape services</h1><p class="lead">Twelve ways we shape outdoor space across Gainesville and North Florida, all quoted free.</p></div></section>
 <nav class="chips wrap" aria-label="Jump to a service">{chips}</nav>
 <div class="wrap svlist">{"".join(rows)}</div>
 <section class="sec proc2"><div class="wrap"><p class="kicker center">Our working process</p><h2 class="h2 center">Four steps before the first paver.</h2><ol class="p4">{"".join(f'<li><span>{n}</span><h3>{t}</h3><p>{d}</p></li>' for n,t,d in PROCESS[:4])}</ol>
