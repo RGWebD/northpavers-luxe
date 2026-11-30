@@ -40,7 +40,7 @@ SERVICES = [
  ("driveways","Driveways","Interlocking strength at the front of the house.",
   "Paver driveways are a handsome, durable alternative to plain concrete or asphalt. Individual units of concrete, brick or natural stone interlock to form a solid yet flexible surface, and any single paver can be lifted and replaced.",
   ["Increased property value","Improved drainage","Low maintenance","Flexibility","Easy repairs","Durability"],
-  "paver-driveway","A grey paver driveway in front of a three-car garage"),
+  "paver-driveway","A grey paver driveway in front of a white garage"),
  ("walkways","Walkways","Paths in the style, color and size you choose.",
   "From the front door to the garden gate, we create walkways in the style, color and size you want, from wide formal runs to curved garden paths.",
   ["Custom layout","Choice of color & pattern","Durability","Low maintenance"],

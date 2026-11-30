@@ -16,7 +16,7 @@ G=[
 ("patio",118,"Long covered porch floored with multi-tone grey pavers"),
 ("pool",537,"Screened pool enclosure with a grey paver deck"),
 ("fire",165,"Paver fire-pit circle with a walkway at sunset"),
-("drive",316,"Grey paver driveway in front of a three-car garage"),
+("drive",316,"Grey paver driveway in front of a white garage"),
 ("pool",297,"Travertine pool deck with a raised spa behind a white home"),
 ("walk",594,"Curved paver walkway leading to a new white home"),
 ("patio",233,"Raised travertine patio under a covered porch"),
