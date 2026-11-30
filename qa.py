@@ -2,7 +2,7 @@ import asyncio, json, sys, re
 from playwright.async_api import async_playwright
 BASE=sys.argv[1] if len(sys.argv)>1 else "http://localhost:8765/"
 TAG=sys.argv[2] if len(sys.argv)>2 else "r1"
-PAGES=["","services.html"]
+PAGES=["","services.html","404.html"]
 async def main():
   async with async_playwright() as p:
     b=await p.chromium.launch(executable_path="/usr/bin/google-chrome")
@@ -42,9 +42,10 @@ async def main():
               y=await pg.evaluate(f"document.querySelector('{sel}').getBoundingClientRect().top+scrollY")
               await pg.evaluate(f"window.scrollTo(0,{y})"); await pg.wait_for_timeout(700)
               await pg.screenshot(path=f"shots/{name}_{sel[1:]}.png")
-          else:
+          elif path=="services.html":
             await pg.evaluate("window.scrollTo(0,document.querySelector('#driveways').offsetTop-80)"); await pg.wait_for_timeout(800)
             await pg.screenshot(path=f"shots/{name}_sv.png")
+          else: pass
           await pg.close()
         await ctx.close()
     await b.close()
