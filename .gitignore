@@ -1,0 +1,5 @@
+src/raw/
+src/social/*.html
+src/*.html
+src/wb/
+__pycache__/

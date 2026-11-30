@@ -1,0 +1,35 @@
+# North Pavers Hardscaping
+> Paver installation and maintenance company in Gainesville, Florida, serving Gainesville and North Florida. Residential, commercial, and subcontracting for builders. Rated 4.9/5 on Google (43 reviews). Identifies as women-owned and Latino-owned (Google listing).
+
+- Phone: (352) 318-4092 (also listed on their earlier site: (352) 888-2132)
+- Email: info@northpavers.com
+- Hours: Monday–Saturday 7 AM–5 PM, Sunday closed (Google listing)
+- Free estimates and consultations.
+- Tagline: "Concrete Visions, Solid Realities"
+- Social: https://www.facebook.com/northpavershardscaping/ | https://www.instagram.com/northpavershardscaping/ | https://www.tiktok.com/@north.pavers.hard | https://youtube.com/@northpavershardscaping
+
+## Services
+- Pool Decks: Paver pool decks combine beauty with function: a durable, good-looking surface for lounging and entertaining that stands up to pool water and chemicals. Pavers come in many shapes, sizes, colors, textures and materials, so the deck can be matched to the house. (https://rgwebd.github.io/northpavers-luxe/services.html#pool-decks)
+- Back Patios: A paver back patio turns the yard into living space. Careful installation gives a seamless, durable surface that looks good on day one and keeps looking good for years. (https://rgwebd.github.io/northpavers-luxe/services.html#back-patios)
+- Driveways: Paver driveways are a handsome, durable alternative to plain concrete or asphalt. Individual units of concrete, brick or natural stone interlock to form a solid yet flexible surface, and any single paver can be lifted and replaced. (https://rgwebd.github.io/northpavers-luxe/services.html#driveways)
+- Walkways: From the front door to the garden gate, we create walkways in the style, color and size you want, from wide formal runs to curved garden paths. (https://rgwebd.github.io/northpavers-luxe/services.html#walkways)
+- Fire Pits: Customers have trusted us with paver fire pits as part of their patios: a round, stone-built centerpiece set into gravel or pavers for evenings outside. (https://rgwebd.github.io/northpavers-luxe/services.html#fire-pits)
+- Retaining Walls: Retaining walls give a special and functional touch to gardens and the front of the home: raised beds around trees, borders along the house and terraces that hold the soil in place. (https://rgwebd.github.io/northpavers-luxe/services.html#retaining-walls)
+- Outdoor Kitchens: An outdoor kitchen made with pavers joins the joy of cooking with outdoor living. Built from durable, attractive paver materials, it blends into its surroundings and becomes the hub of the yard. (https://rgwebd.github.io/northpavers-luxe/services.html#outdoor-kitchens)
+- Deck Drains: Deck drains redirect rainwater and collect excess water from the pool. By moving water off the deck they keep surfaces from getting slippery, protect the structure and the pavers, and prevent soil erosion. (https://rgwebd.github.io/northpavers-luxe/services.html#deck-drains)
+- Concrete Pavers: Concrete pavers add sophistication and durability. They come in many shapes, sizes and colors for patios, walkways, driveways, porches and even interior floors. (https://rgwebd.github.io/northpavers-luxe/services.html#concrete-pavers)
+- Landscaping: Thoughtful arrangement of plants, trees, shrubs and flowers around your hardscape, balancing nature with the built features for curb appeal and usable outdoor space. (https://rgwebd.github.io/northpavers-luxe/services.html#landscaping)
+- Pressure Washing: Pressure washing cleans pavers, restores their appearance and extends their life. Not every paver material should be pressure washed, so talk with us before cleaning. It is also the first step before sealing. (https://rgwebd.github.io/northpavers-luxe/services.html#pressure-washing)
+- Sanding & Sealing: Joint sand fills the gaps and keeps pavers from shifting; sealing protects against stains, UV and weather and keeps the surface looking new. (https://rgwebd.github.io/northpavers-luxe/services.html#sanding-sealing)
+
+## Working process
+1. Consultation: We walk the space with you, explain what each option involves and answer every question, so you start with clarity.
+2. Custom design & quote: Once we know the service you need, we show you the designs we can offer, with the costs and rates laid out.
+3. Previous work: We show you projects we've finished for the same service, so you can see the finish before you commit.
+4. Contract & planning: When you're happy with the advice and the price, we put every detail in writing, including the timeline for delivery.
+
+## Pages
+- Home: https://rgwebd.github.io/northpavers-luxe/
+- Services: https://rgwebd.github.io/northpavers-luxe/services.html
+
+Design preview by RGWebD (unofficial demo).
