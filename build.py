@@ -1,5 +1,9 @@
 import json, os, html, shutil
 from data import *
+from gallery_src import CATS
+GAL = json.load(open("gallery.json"))
+CATN = dict(CATS)
+SVC_CAT = {"pool-decks":"pool","back-patios":"patio","driveways":"drive","walkways":"walk","fire-pits":"fire","retaining-walls":"wall","landscaping":"land"}
 OUT = "docs"
 E = html.escape
 
@@ -50,7 +54,7 @@ def header(cur):
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="hd" id="top"><div class="hd-in">
 <a class="brand" href="./" aria-label="{NAME}, home">{MONO}<span class="wm"><b>North Pavers</b><i>Hardscaping</i></span></a>
-<nav class="nav" aria-label="Main">{a("services.html","Services","services")}{a("./#process","Process","process")}{a("./#reviews","Reviews","reviews")}{a("./#estimate","Contact","contact")}</nav>
+<nav class="nav" aria-label="Main">{a("services.html","Services","services")}{a("gallery.html","Gallery","gallery")}{a("./#process","Process","process")}{a("./#reviews","Reviews","reviews")}{a("./#estimate","Contact","contact")}</nav>
 <a class="hd-tel" href="tel:{TEL}">{PHONE}</a>
 <a class="btn btn-solid hd-cta" href="./#estimate">Free Estimate</a>
 </div></header>'''
@@ -137,6 +141,17 @@ def home():
  </div>
 </section>
 
+<section class="work sec" id="work" aria-labelledby="work-h">
+ <div class="wrap">
+  <div class="work-hd">
+   <div><p class="kicker">The finished work</p><h2 id="work-h" class="h2">See it laid,<br>before you decide.</h2></div>
+   <p class="work-lead">{len(GAL)} photos of real North Pavers projects across Gainesville and North Florida, straight from their own posts: pool decks, patios, driveways, walkways and fire pits.</p>
+  </div>
+  <div class="work-grid">{work_tiles()}</div>
+  <div class="work-ft"><nav class="work-cats" aria-label="Gallery by service">{work_cats()}</nav><a class="btn btn-ghost" href="gallery.html">View all {len(GAL)} photos</a></div>
+ </div>
+</section>
+
 <section class="svc sec" aria-labelledby="svc-h">
  <div class="wrap svc-in">
   <figure class="svc-ph rv-up"><img src="assets/img/herringbone-walk.webp" alt="A red brick herringbone walkway curving between planted beds" width="1000" height="1333" loading="lazy"></figure>
@@ -194,7 +209,7 @@ def services():
     for i,(slug,name,one,long,bul,img,alt) in enumerate(SERVICES,1):
         ph = f'<figure class="sv-ph"><img src="assets/img/{img}.webp" alt="{E(alt)}" loading="lazy"></figure>' if img else f'<div class="sv-ph sv-noph" aria-hidden="true"><span>{name}</span></div>'
         lis = "".join(f'<li>{b}</li>' for b in bul)
-        rows.append(f'''<article class="sv rv-up" id="{slug}">{ph}<div class="sv-tx"><p class="sv-n">{i:02d}</p><h2 class="h3">{name}</h2><p class="sv-one">{one}</p><p>{long}</p><ul class="sv-b">{lis}</ul><a class="lk" href="./#estimate">Free estimate for {name.lower()} →</a></div></article>''')
+        rows.append(f'''<article class="sv rv-up" id="{slug}">{ph}<div class="sv-tx"><p class="sv-n">{i:02d}</p><h2 class="h3">{name}</h2><p class="sv-one">{one}</p><p>{long}</p><ul class="sv-b">{lis}</ul><p class="sv-lks"><a class="lk" href="./#estimate">Free estimate for {name.lower()} →</a>{f'<a class="lk" href="gallery.html#{SVC_CAT[slug]}">See {gcount(SVC_CAT[slug])} photos →</a>' if slug in SVC_CAT and gcount(SVC_CAT[slug]) else ''}</p></div></article>''')
     body = f'''<body class="inner">{header("services")}<main id="main">
 <section class="phero"><img src="assets/img/farmhouse-pool.webp" alt="A light paver pool deck with stone pillars behind a white farmhouse" width="1450" height="1536" style="object-position:50% 62%"><div class="wrap phero-in"><nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> / <span>Services</span></nav><h1 class="h1">Hardscape services</h1><p class="lead">Twelve ways we shape outdoor space across Gainesville and North Florida, all quoted free.</p></div></section>
 <nav class="chips wrap" aria-label="Jump to a service">{chips}</nav>
@@ -204,12 +219,52 @@ def services():
 </main>'''
     return h + body + footer()
 
+def gcount(c): return sum(1 for g in GAL if g["c"]==c)
+
+def work_tiles():
+    pick = ["001","002","003","004","005","007","008"]
+    by = {g["k"]:g for g in GAL}
+    out = []
+    for n,k in enumerate(pick):
+        g = by[k]
+        out.append(f'<a class="wt wt{n+1} rv-up" href="gallery.html#{g["c"]}"><img src="assets/g/{k}-s.webp" alt="{E(g["a"])}" width="{g["tw"]}" height="{g["th"]}" loading="lazy" decoding="async"><span class="wt-c">{CATN[g["c"]]}</span></a>')
+    return "".join(out)
+
+def work_cats():
+    return "".join(f'<a href="gallery.html#{c}">{n} <span>{gcount(c)}</span></a>' for c,n in CATS if gcount(c))
+
+def gallery():
+    ld = [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE},{"@type":"ListItem","position":2,"name":"Gallery","item":BASE+"gallery.html"}]},
+          {"@context":"https://schema.org","@type":"ImageGallery","name":f"{NAME} project gallery","url":BASE+"gallery.html","description":f"{len(GAL)} photos of paver pool decks, patios, driveways, walkways, fire pits and walls installed by {NAME} in Gainesville and North Florida.","provider":{"@id":BASE+"#business"},
+           "image":[{"@type":"ImageObject","contentUrl":BASE+f'assets/g/{g["k"]}.webp',"caption":g["a"]} for g in GAL[:12]]}]
+    h = head(f"Project Gallery: Paver Pool Decks, Patios & Driveways | {SHORT}",
+             f"{len(GAL)} photos of real paver projects by North Pavers Hardscaping in Gainesville and North Florida: pool decks, patios, driveways, walkways, fire pits and walls.",
+             "gallery.html", ld)
+    fil = f'<button type="button" class="gf" data-f="all" aria-pressed="true">All <span>{len(GAL)}</span></button>' + "".join(f'<button type="button" class="gf" data-f="{c}" aria-pressed="false">{n} <span>{gcount(c)}</span></button>' for c,n in CATS if gcount(c))
+    items = []
+    for i,g in enumerate(GAL):
+        wide = " wide" if g["w"]/g["h"] > 1.25 else ""
+        items.append(f'<li class="gi{wide}" data-c="{g["c"]}"><a href="assets/g/{g["k"]}.webp" data-cat="{CATN[g["c"]]}"><img src="assets/g/{g["k"]}-s.webp" alt="{E(g["a"])}" width="{g["tw"]}" height="{g["th"]}" loading="{"eager" if i<6 else "lazy"}" decoding="async"><span class="gi-c">{CATN[g["c"]]}</span></a></li>')
+    G0 = GAL[0]
+    body = (f'<body class="inner gal">{header("gallery")}<main id="main">\n'
+     f'<section class="phero"><img src="assets/g/001.webp" alt="{E(G0["a"])}" width="{G0["w"]}" height="{G0["h"]}" style="object-position:50% 30%" fetchpriority="high"><div class="wrap phero-in"><nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> / <span>Gallery</span></nav><h1 class="h1">The work</h1><p class="lead">{len(GAL)} photos of finished North Pavers projects, from pool decks to front walks. Every photo is their own, from their Google, Facebook and Instagram posts.</p></div></section>\n'
+     f'<div class="wrap gtools"><div class="gfil" role="group" aria-label="Filter photos by service">{fil}</div><p class="gcount" id="gcount" aria-live="polite">Showing all {len(GAL)} photos</p></div>\n'
+     f'<div class="wrap"><ul class="ggrid" id="ggrid">{"".join(items)}</ul></div>\n'
+     f'<section class="sec gcta"><div class="wrap center"><p class="kicker center">Like what you see?</p><h2 class="h2 center">Let&rsquo;s plan yours.</h2><p class="lead center">Free consultation and quote across Gainesville and North Florida.</p><p class="gcta-b"><a class="btn btn-solid big" href="./#estimate">Request a Free Estimate</a><a class="btn btn-line big" href="tel:{TEL}">Call {PHONE}</a></p></div></section>\n'
+     '</main>\n'
+     '<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>'
+     '<div class="lb-top"><p class="lb-n" id="lb-n"></p><button type="button" class="lb-x" id="lb-x" aria-label="Close viewer">&times;</button></div>'
+     '<div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>'
+     '<button type="button" class="lb-a lb-prev" id="lb-prev" aria-label="Previous photo">&lsaquo;</button><button type="button" class="lb-a lb-next" id="lb-next" aria-label="Next photo">&rsaquo;</button>'
+     '<p class="lb-cap" id="lb-cap"></p></div>')
+    return h + body + footer().replace('<script src="assets/site.js" defer></script>','<script src="assets/site.js" defer></script><script src="assets/gallery.js" defer></script>')
+
 def notfound():
     h = head(f"Page not found | {SHORT}", "This page doesn't exist. Head back to North Pavers Hardscaping.", "404.html")
     h = h.replace('href="assets/', 'href="/northpavers-luxe/assets/')
     body = f'''<body class="inner nf">{header("")}<main id="main" class="nf-in wrap"><p class="kicker">404</p><h1 class="h1">This path isn't paved yet.</h1><p class="lead">The page you're looking for doesn't exist.</p><p><a class="btn btn-solid" href="/northpavers-luxe/">Back to home</a> <a class="btn btn-line" href="/northpavers-luxe/services.html">Services</a></p></main>'''
-    f = footer().replace('src="assets/', 'src="/northpavers-luxe/assets/').replace('href="./', 'href="/northpavers-luxe/').replace('href="services.html', 'href="/northpavers-luxe/services.html')
-    b = body.replace('href="./"','href="/northpavers-luxe/"').replace('href="./#','href="/northpavers-luxe/#').replace('href="services.html','href="/northpavers-luxe/services.html')
+    f = footer().replace('src="assets/', 'src="/northpavers-luxe/assets/').replace('href="./', 'href="/northpavers-luxe/').replace('href="services.html', 'href="/northpavers-luxe/services.html').replace('href="gallery.html', 'href="/northpavers-luxe/gallery.html')
+    b = body.replace('href="gallery.html','href="/northpavers-luxe/gallery.html').replace('href="./"','href="/northpavers-luxe/"').replace('href="./#','href="/northpavers-luxe/#').replace('href="services.html','href="/northpavers-luxe/services.html')
     return h + b + f
 
 def write(p, s):
@@ -219,10 +274,11 @@ if __name__ == "__main__":
     os.makedirs(OUT+"/assets", exist_ok=True)
     shutil.copy("src_assets/site.css", OUT+"/assets/site.css")
     shutil.copy("src_assets/site.js", OUT+"/assets/site.js")
+    shutil.copy("src_assets/gallery.js", OUT+"/assets/gallery.js")
     open(OUT+"/assets/favicon.svg","w").write(FAV_SVG)
-    write("index.html", home()); write("services.html", services()); write("404.html", notfound())
+    write("index.html", home()); write("services.html", services()); write("404.html", notfound()); write("gallery.html", gallery())
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
-    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc></url><url><loc>{BASE}services.html</loc></url></urlset>\n')
+    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc></url><url><loc>{BASE}services.html</loc></url><url><loc>{BASE}gallery.html</loc></url></urlset>\n')
     svc = "\n".join(f"- {s[1]}: {s[3]} ({BASE}services.html#{s[0]})" for s in SERVICES)
     write("llms.txt", f"""# {NAME}
 > Paver installation and maintenance company in Gainesville, Florida, serving Gainesville and North Florida. Residential, commercial, and subcontracting for builders. Rated {RATING}/5 on Google ({COUNT} reviews). Identifies as women-owned and Latino-owned (Google listing).
@@ -243,6 +299,7 @@ if __name__ == "__main__":
 ## Pages
 - Home: {BASE}
 - Services: {BASE}services.html
+- Gallery: {BASE}gallery.html ({len(GAL)} photos of their own finished projects; """ + ", ".join(f"{n}: {gcount(c)}" for c,n in CATS) + f""")
 
 Design preview by RGWebD (unofficial demo).
 """)

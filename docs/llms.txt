@@ -31,5 +31,6 @@
 ## Pages
 - Home: https://rgwebd.github.io/northpavers-luxe/
 - Services: https://rgwebd.github.io/northpavers-luxe/services.html
+- Gallery: https://rgwebd.github.io/northpavers-luxe/gallery.html (114 photos of their own finished projects; Pool decks: 38, Patios & porches: 30, Driveways: 5, Walkways: 20, Fire pits: 11, Walls & steps: 8, Landscaping: 2)
 
 Design preview by RGWebD (unofficial demo).

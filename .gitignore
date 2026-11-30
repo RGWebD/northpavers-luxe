@@ -3,3 +3,6 @@ src/social/*.html
 src/*.html
 src/wb/
 __pycache__/
+src/more/
+src/gallery_raw/
+shots/

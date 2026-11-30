@@ -1,0 +1,1028 @@
+[
+{
+"k": "001",
+"c": "pool",
+"a": "Grey paver pool deck with a raised spa in a new neighborhood",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "002",
+"c": "pool",
+"a": "Freeform pool with a rock waterfall and a grey paver deck",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "003",
+"c": "drive",
+"a": "Paver driveway in front of a white modern farmhouse",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "004",
+"c": "fire",
+"a": "Paver fire-pit patio with built-in lights at night",
+"w": 720,
+"h": 720,
+"tw": 640,
+"th": 640
+},
+{
+"k": "005",
+"c": "walk",
+"a": "Curved herringbone clay-brick walkway through a front yard",
+"w": 1534,
+"h": 1534,
+"tw": 640,
+"th": 640
+},
+{
+"k": "006",
+"c": "pool",
+"a": "Light paver pool deck with stone pillars behind a white farmhouse",
+"w": 1450,
+"h": 1536,
+"tw": 640,
+"th": 678
+},
+{
+"k": "007",
+"c": "fire",
+"a": "Fire pit and Adirondack chairs on the paver deck beside a pool",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "008",
+"c": "patio",
+"a": "Clay-brick front porch with rocking chairs",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "009",
+"c": "pool",
+"a": "Wide travertine pool deck with an artificial-turf inlay",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "010",
+"c": "walk",
+"a": "Long grey paver walkway crossing a lawn under live oaks",
+"w": 1200,
+"h": 1600,
+"tw": 640,
+"th": 853
+},
+{
+"k": "011",
+"c": "pool",
+"a": "Freeform pool and paver deck behind a home at sunset",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "012",
+"c": "wall",
+"a": "Curved seat wall around a round paver patio at sunset",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "013",
+"c": "patio",
+"a": "Long covered porch floored with multi-tone grey pavers",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "014",
+"c": "pool",
+"a": "Screened pool enclosure with a grey paver deck",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "015",
+"c": "fire",
+"a": "Paver fire-pit circle with a walkway at sunset",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "016",
+"c": "drive",
+"a": "Grey paver driveway in front of a three-car garage",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "017",
+"c": "pool",
+"a": "Travertine pool deck with a raised spa behind a white home",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "018",
+"c": "walk",
+"a": "Curved paver walkway leading to a new white home",
+"w": 1350,
+"h": 1800,
+"tw": 640,
+"th": 853
+},
+{
+"k": "019",
+"c": "patio",
+"a": "Raised travertine patio under a covered porch",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "020",
+"c": "pool",
+"a": "Raised blue-tile spa set in a grey paver deck",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "021",
+"c": "fire",
+"a": "Fire pit with Adirondack chairs under a live oak",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "022",
+"c": "pool",
+"a": "Travertine pool deck edged with artificial turf",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "023",
+"c": "patio",
+"a": "Curved clay-brick patio under oak trees",
+"w": 1534,
+"h": 1534,
+"tw": 640,
+"th": 640
+},
+{
+"k": "024",
+"c": "walk",
+"a": "Herringbone clay-paver path between garden beds",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "025",
+"c": "pool",
+"a": "Round raised spa with blue tile on a paver patio",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "026",
+"c": "drive",
+"a": "Wide paver driveway in a new neighborhood",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "027",
+"c": "wall",
+"a": "Paver steps with a curved landing up to a back deck",
+"w": 1152,
+"h": 1152,
+"tw": 640,
+"th": 640
+},
+{
+"k": "028",
+"c": "pool",
+"a": "Raised spa and grey paver deck beside a covered lanai",
+"w": 1350,
+"h": 1800,
+"tw": 640,
+"th": 853
+},
+{
+"k": "029",
+"c": "patio",
+"a": "Paver patio under a modern pergola",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "030",
+"c": "fire",
+"a": "Stone fire pit on a blue-grey paver pad",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "031",
+"c": "pool",
+"a": "Travertine-look pool coping beside a tall hedge",
+"w": 736,
+"h": 736,
+"tw": 640,
+"th": 640
+},
+{
+"k": "032",
+"c": "walk",
+"a": "Stepped paver walkway up to a front porch",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "033",
+"c": "patio",
+"a": "Covered porch with a ceiling fan and grey pavers",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "034",
+"c": "pool",
+"a": "Travertine deck wrapping a pool and covered lanai",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "035",
+"c": "land",
+"a": "White rock landscaping with young palms around a tree",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "036",
+"c": "pool",
+"a": "Freeform blue pool with a grey paver deck under oak trees",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "037",
+"c": "patio",
+"a": "Polished travertine-look patio behind a tan home",
+"w": 1152,
+"h": 1152,
+"tw": 640,
+"th": 640
+},
+{
+"k": "038",
+"c": "drive",
+"a": "Commercial paver drive lined with parked cars",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "039",
+"c": "fire",
+"a": "Clay-brick patio with a fire bowl and outdoor sectional",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "040",
+"c": "pool",
+"a": "Raised travertine spa spilling into the pool",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "041",
+"c": "walk",
+"a": "Paver walkway with steps leading to a fire-pit pad",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "042",
+"c": "wall",
+"a": "Paver seat walls around a fire-pit patio",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "043",
+"c": "pool",
+"a": "Grey paver pool deck beside a screened porch",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "044",
+"c": "patio",
+"a": "Large grey paver patio in front of a white farmhouse porch",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "045",
+"c": "pool",
+"a": "Rectangular pool with brick coping and a grey paver deck",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "046",
+"c": "walk",
+"a": "Red brick path through a planted garden",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "047",
+"c": "fire",
+"a": "Stone fire pit on a grey paver patio",
+"w": 945,
+"h": 945,
+"tw": 640,
+"th": 640
+},
+{
+"k": "048",
+"c": "pool",
+"a": "Pool with a paver deck in front of a white gabled home",
+"w": 1440,
+"h": 1440,
+"tw": 640,
+"th": 640
+},
+{
+"k": "049",
+"c": "patio",
+"a": "Furnished covered porch with grey pavers",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "050",
+"c": "wall",
+"a": "Clay-brick seat wall beside a brick patio",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "051",
+"c": "pool",
+"a": "Grey paver deck inside a screened pool enclosure",
+"w": 1000,
+"h": 1000,
+"tw": 640,
+"th": 640
+},
+{
+"k": "052",
+"c": "drive",
+"a": "Grey paver driveway beside a garden walkway",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "053",
+"c": "pool",
+"a": "Pool and spa with a light paver deck behind a white house",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "054",
+"c": "patio",
+"a": "Clay-brick patio at a front door",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "055",
+"c": "walk",
+"a": "Red brick herringbone walkway curving between planted beds",
+"w": 1000,
+"h": 1333,
+"tw": 640,
+"th": 853
+},
+{
+"k": "056",
+"c": "pool",
+"a": "Long rectangular pool with grey pavers and a hedge",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "057",
+"c": "fire",
+"a": "Fire-pit patio reached by a paver walkway",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "058",
+"c": "patio",
+"a": "Covered lanai with multi-tone pavers",
+"w": 1199,
+"h": 1199,
+"tw": 640,
+"th": 640
+},
+{
+"k": "059",
+"c": "pool",
+"a": "Paver pool deck with a raised spa under a cloudy sky",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "060",
+"c": "land",
+"a": "White rock bed with agaves and driftwood",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "061",
+"c": "walk",
+"a": "Curved paver path through landscaped beds",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "062",
+"c": "pool",
+"a": "Blue pool with brick-red paver coping",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "063",
+"c": "patio",
+"a": "Paver floor with a border inlay under a large steel pavilion",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "064",
+"c": "wall",
+"a": "Clay-brick retaining walls framing a brick path",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "065",
+"c": "pool",
+"a": "Pool deck pavers behind a metal-roofed home",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "066",
+"c": "fire",
+"a": "Fire pit on a paver pad with a walkway",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "067",
+"c": "patio",
+"a": "Large sandstone-look paver patio",
+"w": 1152,
+"h": 1152,
+"tw": 640,
+"th": 640
+},
+{
+"k": "068",
+"c": "pool",
+"a": "Freeform pool with a warm-toned paver deck",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "069",
+"c": "walk",
+"a": "Side-yard paver walkway along a white fence",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "070",
+"c": "patio",
+"a": "Clay-brick patio with outdoor seating",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "071",
+"c": "pool",
+"a": "Screened pool enclosure with a warm paver deck",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "072",
+"c": "wall",
+"a": "Wide stone steps with a curved landing",
+"w": 924,
+"h": 924,
+"tw": 640,
+"th": 640
+},
+{
+"k": "073",
+"c": "patio",
+"a": "Long covered porch with light grey pavers",
+"w": 1350,
+"h": 1800,
+"tw": 640,
+"th": 853
+},
+{
+"k": "074",
+"c": "pool",
+"a": "Grey paver pool deck behind a brick home",
+"w": 1440,
+"h": 1440,
+"tw": 640,
+"th": 640
+},
+{
+"k": "075",
+"c": "fire",
+"a": "Fire-pit pad and walkway behind a home",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "076",
+"c": "walk",
+"a": "Narrow clay-paver garden path",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "077",
+"c": "pool",
+"a": "Fire table and grey paver pool deck at a new build",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "078",
+"c": "patio",
+"a": "Travertine-look porch outside a bay window",
+"w": 361,
+"h": 640,
+"tw": 361,
+"th": 640
+},
+{
+"k": "079",
+"c": "pool",
+"a": "Pool deck pavers behind a red-brick home",
+"w": 1440,
+"h": 1440,
+"tw": 640,
+"th": 640
+},
+{
+"k": "080",
+"c": "walk",
+"a": "Curved paver walkway beside a grey home",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "081",
+"c": "patio",
+"a": "Travertine patio behind a tan stucco home",
+"w": 1152,
+"h": 1152,
+"tw": 640,
+"th": 640
+},
+{
+"k": "082",
+"c": "pool",
+"a": "Pool with stone steps and a dark paver deck",
+"w": 1152,
+"h": 1152,
+"tw": 640,
+"th": 640
+},
+{
+"k": "083",
+"c": "wall",
+"a": "Seat walls and planters on a paver patio",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "084",
+"c": "patio",
+"a": "Grey paver patio outside a screened porch",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "085",
+"c": "pool",
+"a": "New pool and paver deck at dusk",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "086",
+"c": "walk",
+"a": "Curved grey paver path",
+"w": 946,
+"h": 946,
+"tw": 640,
+"th": 640
+},
+{
+"k": "087",
+"c": "fire",
+"a": "Round stone fire pit on gravel beside a paver patio",
+"w": 1000,
+"h": 1333,
+"tw": 640,
+"th": 853
+},
+{
+"k": "088",
+"c": "patio",
+"a": "Grey paver patio wrapping a sunroom",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "089",
+"c": "pool",
+"a": "Light grey paver pool deck behind a single-story home",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "090",
+"c": "walk",
+"a": "Clay-brick walkway with a brick border",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "091",
+"c": "patio",
+"a": "Grey paver patio framed by a privacy fence",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "092",
+"c": "pool",
+"a": "Blue-tile spa and pool edge framed by grey pavers",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "093",
+"c": "walk",
+"a": "Tan paver walkway along the side of a home",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "094",
+"c": "patio",
+"a": "Grey paver patio along a glass-doored home",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "095",
+"c": "pool",
+"a": "Raised spa and patio pavers behind a white home",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "096",
+"c": "walk",
+"a": "Garden path with a red brick border",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "097",
+"c": "patio",
+"a": "Brown paver patio behind a cream two-story house",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "098",
+"c": "pool",
+"a": "Paver pool deck at sunset",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "099",
+"c": "walk",
+"a": "Brick path through a flower garden",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "100",
+"c": "patio",
+"a": "Tumbled clay-brick patio beside a raised bed",
+"w": 1534,
+"h": 1534,
+"tw": 640,
+"th": 640
+},
+{
+"k": "101",
+"c": "pool",
+"a": "Pool with a tan paver deck behind a grey home",
+"w": 640,
+"h": 1136,
+"tw": 507,
+"th": 900
+},
+{
+"k": "102",
+"c": "walk",
+"a": "Paver walkway past the house toward the pool",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "103",
+"c": "patio",
+"a": "Covered porch with grey pavers",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "104",
+"c": "pool",
+"a": "Spa and paver deck behind a white farmhouse",
+"w": 1350,
+"h": 1800,
+"tw": 640,
+"th": 853
+},
+{
+"k": "105",
+"c": "walk",
+"a": "Grey paver walkway along a home",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "106",
+"c": "patio",
+"a": "Grey paver patio outside a back door",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "107",
+"c": "pool",
+"a": "Pool and paver deck beside a two-story brick house",
+"w": 1440,
+"h": 1440,
+"tw": 640,
+"th": 640
+},
+{
+"k": "108",
+"c": "walk",
+"a": "Wide grey paver path",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "109",
+"c": "patio",
+"a": "Cream travertine patio in a shaded yard",
+"w": 1152,
+"h": 1152,
+"tw": 640,
+"th": 640
+},
+{
+"k": "110",
+"c": "patio",
+"a": "Travertine lanai floor at a new home",
+"w": 1536,
+"h": 1536,
+"tw": 640,
+"th": 640
+},
+{
+"k": "111",
+"c": "patio",
+"a": "Paver patio behind a small grey home",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "112",
+"c": "patio",
+"a": "Paver patio leading to a backyard shed",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "113",
+"c": "patio",
+"a": "Covered lanai with grey pavers beside a screened pool",
+"w": 1200,
+"h": 1200,
+"tw": 640,
+"th": 640
+},
+{
+"k": "114",
+"c": "wall",
+"a": "Curved paver retaining wall forming a raised bed around a tree",
+"w": 360,
+"h": 640,
+"tw": 360,
+"th": 640
+}
+]
